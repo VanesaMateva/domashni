@@ -7,11 +7,11 @@
       "RelativeMoniker": "D:0:0:{56B662BF-AB36-4507-A0B1-B8510459D20A}|sortingVmykvane\\sortingVmykvane.csproj|solutionrelative:sortingvmykvane\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{477CF470-9B23-4015-9273-D6F8FDDD3D2A}|selectionSort\\selectionSort.csproj|c:\\users\\vanes\\documents\\school\\sortings\\selectionsort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{477CF470-9B23-4015-9273-D6F8FDDD3D2A}|selectionSort\\selectionSort.csproj|C:\\Users\\vanes\\Documents\\school\\sortings\\selectionsort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{477CF470-9B23-4015-9273-D6F8FDDD3D2A}|selectionSort\\selectionSort.csproj|solutionrelative:selectionsort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BAED6F33-11A5-458D-9A58-9DFB0BD21A4F}|bubbleSort\\bubbleSort.csproj|c:\\users\\vanes\\documents\\school\\sortings\\bubblesort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BAED6F33-11A5-458D-9A58-9DFB0BD21A4F}|bubbleSort\\bubbleSort.csproj|C:\\Users\\vanes\\Documents\\school\\sortings\\bubblesort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BAED6F33-11A5-458D-9A58-9DFB0BD21A4F}|bubbleSort\\bubbleSort.csproj|solutionrelative:bubblesort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -22,8 +22,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -32,7 +36,7 @@
               "RelativeDocumentMoniker": "sortingVmykvane\\Program.cs",
               "ToolTip": "C:\\Users\\vanes\\Documents\\school\\sortings\\sortingVmykvane\\Program.cs",
               "RelativeToolTip": "sortingVmykvane\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBkAAABLAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBkAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-05T19:20:12.532Z",
               "EditorCaption": ""
@@ -47,8 +51,7 @@
               "RelativeToolTip": "selectionSort\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T19:10:18.072Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-05T19:10:18.072Z"
             },
             {
               "$type": "Document",
@@ -60,12 +63,7 @@
               "RelativeToolTip": "bubbleSort\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T19:07:30.568Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+              "WhenOpened": "2026-03-05T19:07:30.568Z"
             }
           ]
         },
