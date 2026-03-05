@@ -1,0 +1,7 @@
+C:\Users\vanes\Documents\school\sortings\sortingVmykvane\bin\Debug\sortingVmykvane.exe.config
+C:\Users\vanes\Documents\school\sortings\sortingVmykvane\bin\Debug\sortingVmykvane.exe
+C:\Users\vanes\Documents\school\sortings\sortingVmykvane\bin\Debug\sortingVmykvane.pdb
+C:\Users\vanes\Documents\school\sortings\sortingVmykvane\obj\Debug\sortingVmykvane.csproj.AssemblyReference.cache
+C:\Users\vanes\Documents\school\sortings\sortingVmykvane\obj\Debug\sortingVmykvane.csproj.CoreCompileInputs.cache
+C:\Users\vanes\Documents\school\sortings\sortingVmykvane\obj\Debug\sortingVmykvane.exe
+C:\Users\vanes\Documents\school\sortings\sortingVmykvane\obj\Debug\sortingVmykvane.pdb
