@@ -1,0 +1,8 @@
+C:\Users\vanes\Documents\school\ClassStudent\ClassStudent\obj\Debug\ClassStudent.csproj.AssemblyReference.cache
+C:\Users\vanes\Documents\school\ClassStudent\ClassStudent\obj\Debug\ClassStudent.csproj.CoreCompileInputs.cache
+C:\Users\vanes\Documents\school\ClassStudent\ClassStudent\bin\Debug\ClassStudent.exe.config
+C:\Users\vanes\Documents\school\ClassStudent\ClassStudent\bin\Debug\ClassStudent.exe
+C:\Users\vanes\Documents\school\ClassStudent\ClassStudent\bin\Debug\ClassStudent.pdb
+C:\Users\vanes\Documents\school\ClassStudent\ClassStudent\obj\Debug\ClassStudent.exe
+C:\Users\vanes\Documents\school\ClassStudent\ClassStudent\obj\Debug\ClassStudent.pdb
+C:\Users\vanes\Documents\school\ClassStudent\ClassStudent\obj\Debug\ClassStudent.exe.config
